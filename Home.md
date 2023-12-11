@@ -17,12 +17,12 @@ Total: 20 marks
 
 
 Deliverables: 
-2. Source Code + Datasets: Uploaded to GitHub, to be filled by the team leader later before discussion.
+1)Source Code + Datasets: Uploaded to GitHub, to be filled by the team leader later before discussion.
 
-2. Project Cover Sheet:  
+2)Project Cover Sheet:  
 It should include Faculty name, course name, team number, team members’ IDs and names. 
 
-2. Project Description Document: 
+2)Project Description Document: 
 For each model, you should specify: 
 
 1. General Information on dataset: the name of dataset used, number of classes and their labels, the total number of samples in dataset and the size of each (in case of images), and finally the number of samples used in training, validation and testing. 
