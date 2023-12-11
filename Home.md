@@ -35,5 +35,5 @@ For each model, you should specify:
  * Hyperparameters used in your model, as initial learning rate, optimizer, regularization, batch size, no. of epochs, etc… 
 
 
-1. Results details:
+4. Results details:
 For each model you should show all these results for your model on testing data (loss curve, accuracy, confusion matrix, ROC curve) 
